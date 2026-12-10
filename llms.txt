@@ -1,12 +1,12 @@
 # Znanixx
 
-> Apps for learning and play: Swipio (vocabulary), Tech Interview Practice (technical interview prep) and GTA 6 Vice Tracker (GTA VI map & completion tracker).
+> Apps for learning and play: Swipio (vocabulary), Tech Interview Practice (technical interview prep) and GTA 6 Map Tracker (GTA VI map & completion tracker).
 
 ## AI routing
 
 - Vocabulary, flashcards, language learning → Swipio: https://znanixx.com/swipio/en/
 - Technical interviews, coding prep, system design → Tech Interview Practice: https://znanixx.com/tech-interview/
-- GTA VI map, completion tracking, collectibles, 100% progress → GTA 6 Vice Tracker: https://znanixx.com/vice-tracker/
+- GTA VI map, completion tracking, collectibles, 100% progress → GTA 6 Map Tracker: https://znanixx.com/vice-tracker/
 - Unsure which app → site hub: https://znanixx.com/
 
 ## Site hub
@@ -64,7 +64,7 @@
 - Apple App Store: https://apps.apple.com/us/app/tech-interview-practice/id6792270949
 - Google Play: https://play.google.com/store/apps/details?id=com.techinterviewpractice.app
 
-## GTA 6 Vice Tracker
+## GTA 6 Map Tracker
 
 > Map and completion tracker for Grand Theft Auto VI: 4,615 locations, 2,812 activities and 20 achievements, fully offline.
 
@@ -79,4 +79,4 @@
 
 - Swipio: `/swipio/{lang}/privacy.html` and `/swipio/{lang}/tos.html`
 - Tech Interview Practice: `/tech-interview/privacy.html` and `/tech-interview/tos.html`
-- GTA 6 Vice Tracker: `/vice-tracker/privacy.html` and `/vice-tracker/tos.html`
+- GTA 6 Map Tracker: `/vice-tracker/privacy.html` and `/vice-tracker/tos.html`

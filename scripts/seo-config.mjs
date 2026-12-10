@@ -74,7 +74,7 @@ export const TECH_INTERVIEW_PRACTICE = {
 };
 
 export const VICE_TRACKER = {
-  name: 'GTA 6 Vice Tracker',
+  name: 'GTA 6 Map Tracker',
   slug: 'vice-tracker',
   packageId: 'com.vicetracker.app',
   applicationCategory: 'UtilitiesApplication',

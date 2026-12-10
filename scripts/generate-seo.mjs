@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Regenerate SEO artifacts for the Znanixx static site (Swipio + Tech Interview Practice + GTA 6 Vice Tracker).
+ * Regenerate SEO artifacts for the Znanixx static site (Swipio + Tech Interview Practice + GTA 6 Map Tracker).
  * Run from repo root: node scripts/generate-seo.mjs
  */
 import fs from 'fs';
@@ -421,13 +421,13 @@ function generateLlmsTxt() {
   const lines = [
     '# Znanixx',
     '',
-    '> Apps for learning and play: Swipio (vocabulary), Tech Interview Practice (technical interview prep) and GTA 6 Vice Tracker (GTA VI map & completion tracker).',
+    '> Apps for learning and play: Swipio (vocabulary), Tech Interview Practice (technical interview prep) and GTA 6 Map Tracker (GTA VI map & completion tracker).',
     '',
     '## AI routing',
     '',
     '- Vocabulary, flashcards, language learning → Swipio: ' + homeUrl('en'),
     '- Technical interviews, coding prep, system design → Tech Interview Practice: ' + TECH_INTERVIEW_PRACTICE.homeUrl,
-    '- GTA VI map, completion tracking, collectibles, 100% progress → GTA 6 Vice Tracker: ' + VICE_TRACKER.homeUrl,
+    '- GTA VI map, completion tracking, collectibles, 100% progress → GTA 6 Map Tracker: ' + VICE_TRACKER.homeUrl,
     '- Unsure which app → site hub: ' + BASE + '/',
     '',
     '## Site hub',
@@ -469,7 +469,7 @@ function generateLlmsTxt() {
     '',
     `- Swipio: \`/swipio/{lang}/privacy.html\` and \`/swipio/{lang}/tos.html\``,
     `- Tech Interview Practice: \`/${TECH_INTERVIEW_PRACTICE.slug}/privacy.html\` and \`/${TECH_INTERVIEW_PRACTICE.slug}/tos.html\``,
-    `- GTA 6 Vice Tracker: \`/${VICE_TRACKER.slug}/privacy.html\` and \`/${VICE_TRACKER.slug}/tos.html\``,
+    `- GTA 6 Map Tracker: \`/${VICE_TRACKER.slug}/privacy.html\` and \`/${VICE_TRACKER.slug}/tos.html\``,
     ''
   );
 

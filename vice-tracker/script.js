@@ -5,7 +5,7 @@
   const FOOTER_START_YEAR = 2026;
 
   /**
-   * App store URLs. GTA 6 Vice Tracker is not published yet — leave these empty
+   * App store URLs. GTA 6 Map Tracker is not published yet — leave these empty
    * and the badges fall back to the download section with a "coming soon" hint.
    * Once the listings are live, paste the URLs here; every badge updates.
    */
